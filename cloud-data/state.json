@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:33:35.042Z",
+  "updatedAt": "2026-12-05T08:33:04.362Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,30 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-4Ydvw5dEomWZ9cphq-modal-logic-as-a-decision-procedure-for-the-pa-provability",
+      "type": "update",
+      "title": "Modal logic as a decision procedure for the PA provability predicate",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-05T07:50:53.000Z",
+      "reviewedAt": "2026-12-05T08:33:03.437Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/4Ydvw5dEomWZ9cphq/modal-logic-as-a-decision-procedure-for-the-pa-provability",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-HdDzazyjGtw9u6nrt-the-seven-virtues-of-informing",
       "type": "update",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "openai.com-index-gpt-6-1-sol-coderabbit-code-security",
-      "type": "update",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "originalTitle": "",
-      "category": "capabilities",
-      "publishedAt": "2026-10-26T13:45:00.000Z",
-      "reviewedAt": "2026-10-27T04:55:31.530Z",
-      "sourceName": "OpenAI · 研究与技术",
-      "sourceUrl": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-05T07:33:34.432Z",
+      "checkedAt": "2026-12-05T08:33:03.437Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "31fa300b-d328-48af-906f-f325228666f7",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-05T08:33:04.362Z",
+      "message": "检查11个公开入口，1个未完成，3条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "958a8b54-2fd3-4b78-8efc-ab1bbc4d6c9f",
       "mode": "discovery",
@@ -49015,13 +49022,6 @@
       "mode": "discovery",
       "status": "succeeded",
       "at": "2026-11-20T07:03:55.035Z",
-      "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "774538f4-cc85-447c-b481-14b47dccb48d",
-      "mode": "discovery",
-      "status": "succeeded",
-      "at": "2026-11-19T23:01:30.824Z",
       "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
     }
   ],
