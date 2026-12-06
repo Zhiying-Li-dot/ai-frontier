@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T08:19:12.453Z",
+  "updatedAt": "2026-12-06T13:18:15.235Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,54 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-rSsiHoywJEtEYEs7x-the-learning-theory-many-body-correspondence-part-3",
+      "type": "update",
+      "title": "The learning theory-many body correspondence: Part 3",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-06T12:20:58.000Z",
+      "reviewedAt": "2026-12-06T13:18:14.785Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
+    {
+      "id": "lesswrong.com-posts-4oZFvzAM29e5uHNgi-the-ashes-of-tokyo",
+      "type": "update",
+      "title": "The Ashes of Tokyo",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-06T10:08:56.000Z",
+      "reviewedAt": "2026-12-06T13:18:14.785Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/4oZFvzAM29e5uHNgi/the-ashes-of-tokyo",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-XJxdieZ6p7AefXKpi-in-search-of-bright-lines-for-rsi",
       "type": "update",
@@ -48544,136 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "arxiv:2610.33450",
-      "type": "paper",
-      "title": "Secure and Functional Code Generation with Self-Evaluation",
-      "originalTitle": "",
-      "category": "application-security",
-      "publishedAt": "2026-10-27T04:00:00.000Z",
-      "reviewedAt": "2026-10-27T20:39:13.686Z",
-      "sourceName": "arXiv · 安全与隐私",
-      "sourceUrl": "https://arxiv.org/abs/2610.33450",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
-    },
-    {
-      "id": "arxiv:2610.35442",
-      "type": "paper",
-      "title": "Simulation-Efficient Double-Flow Neural Posterior Estimation for Agent-Based Models",
-      "originalTitle": "",
-      "category": "capabilities",
-      "publishedAt": "2026-10-27T04:00:00.000Z",
-      "reviewedAt": "2026-10-27T20:39:13.686Z",
-      "sourceName": "arXiv · 多智能体",
-      "sourceUrl": "https://arxiv.org/abs/2610.35442",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:19:12.069Z",
+      "checkedAt": "2026-12-06T13:18:14.785Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "33737a79-e364-4bc9-aa7e-fa7d375a82dd",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-06T13:18:15.235Z",
+      "message": "检查11个公开入口，1个未完成，4条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "8a4fbf45-9402-42b0-90d4-e0837781bfe8",
       "mode": "discovery",
@@ -49015,13 +49022,6 @@
       "mode": "discovery",
       "status": "succeeded",
       "at": "2026-11-21T01:26:32.446Z",
-      "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "2c50a5e0-fbb4-4450-85a1-c224f80914b5",
-      "mode": "discovery",
-      "status": "succeeded",
-      "at": "2026-11-20T18:04:11.250Z",
       "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
     }
   ],
