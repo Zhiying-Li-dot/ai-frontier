@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:15:01.424Z",
+  "updatedAt": "2026-12-13T13:56:30.191Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,30 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-3LcxnbcCbktgqypHd-risk-rises-for-anthropic-s-model-7",
+      "type": "update",
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-13T13:40:53.000Z",
+      "reviewedAt": "2026-12-13T13:56:29.566Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-WonBh834oWRrtSkXD-walking-through-perfect-condensation",
       "type": "update",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "arxiv:2610.40938",
-      "type": "paper",
-      "title": "DiRAFT: Privacy-Aware Financial Transcript Synthesis from Aggregate Discourse Priors",
-      "originalTitle": "",
-      "category": "capabilities",
-      "publishedAt": "2026-11-02T05:00:00.000Z",
-      "reviewedAt": "2026-11-02T18:14:12.269Z",
-      "sourceName": "arXiv · 人工智能",
-      "sourceUrl": "https://arxiv.org/abs/2610.40938",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-13T13:15:00.611Z",
+      "checkedAt": "2026-12-13T13:56:29.566Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "d2a58541-4a4b-46c4-80c2-14c0d8e4f53d",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-13T13:56:30.191Z",
+      "message": "检查11个公开入口，1个未完成，2条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "ead67bbc-9313-4398-88f2-4b55871b077e",
       "mode": "discovery",
@@ -49015,13 +49022,6 @@
       "mode": "discovery",
       "status": "succeeded",
       "at": "2026-11-27T00:31:45.046Z",
-      "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "c23f1e8c-085f-4141-93e7-4d45bcca9621",
-      "mode": "discovery",
-      "status": "succeeded",
-      "at": "2026-11-26T13:48:51.251Z",
       "message": "检查11个公开入口，0个未完成，20条新候选。全文不足的内容不出刊。"
     }
   ],
