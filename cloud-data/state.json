@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T04:49:27.738Z",
+  "updatedAt": "2026-12-20T05:44:46.268Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -48598,82 +48598,89 @@
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-20T04:49:27.242Z",
+      "checkedAt": "2026-12-20T05:44:45.687Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "f8dbe614-796e-46dc-8f35-ed7339604d20",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-20T05:44:46.268Z",
+      "message": "检查11个公开入口，1个未完成，0条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "0f05685b-ae34-42a8-b4e1-56dbfc2e5029",
       "mode": "discovery",
@@ -49016,13 +49023,6 @@
       "status": "partial",
       "at": "2026-12-05T07:33:35.042Z",
       "message": "检查11个公开入口，1个未完成，13条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "e00f1976-a87a-4496-aee4-80eb12f86dc0",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-04T20:42:50.295Z",
-      "message": "检查11个公开入口，1个未完成，20条新候选。全文不足的内容不出刊。"
     }
   ],
   "budget": {
