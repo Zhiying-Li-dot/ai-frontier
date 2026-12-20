@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:25:08.171Z",
+  "updatedAt": "2026-12-20T19:57:57.068Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,54 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-T3FMzB2sLKdRfGgsc-poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+      "type": "update",
+      "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-20T18:45:00.000Z",
+      "reviewedAt": "2026-12-20T19:57:56.423Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
+    {
+      "id": "lesswrong.com-posts-J2bBzHDsDA4EyfSPv-what-drives-the-increase-of-verbalized-eval-awareness-during",
+      "type": "update",
+      "title": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-20T15:53:29.000Z",
+      "reviewedAt": "2026-12-20T19:57:56.423Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-n8fz4L8vsauQHy6zm-lack-of-observed-active-damage-from-ai-misalignment-is-not",
       "type": "update",
@@ -48544,136 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "lesswrong.com-posts-fooXeRHjgpv4TcoRy-elegy-for-what-s-left-of-the-normal",
-      "type": "update",
-      "title": "Elegy for What’s Left of the Normal",
-      "originalTitle": "",
-      "category": "frontier-safety",
-      "publishedAt": "2026-11-08T16:48:06.000Z",
-      "reviewedAt": "2026-11-08T20:25:44.744Z",
-      "sourceName": "LessWrong · 技术讨论",
-      "sourceUrl": "https://www.lesswrong.com/posts/fooXeRHjgpv4TcoRy/elegy-for-what-s-left-of-the-normal",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
-    },
-    {
-      "id": "lesswrong.com-posts-WsTiYqDbrizQnEoXa-ai-safety-course-update",
-      "type": "update",
-      "title": "AI safety course update",
-      "originalTitle": "",
-      "category": "frontier-safety",
-      "publishedAt": "2026-11-08T16:44:39.000Z",
-      "reviewedAt": "2026-11-08T20:25:44.744Z",
-      "sourceName": "LessWrong · 技术讨论",
-      "sourceUrl": "https://www.lesswrong.com/posts/WsTiYqDbrizQnEoXa/ai-safety-course-update",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-20T14:25:07.484Z",
+      "checkedAt": "2026-12-20T19:57:56.423Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "79d38384-da37-4f2f-a371-b93b53373ea9",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-20T19:57:57.068Z",
+      "message": "检查11个公开入口，1个未完成，2条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "af20351d-b82e-4e8d-8267-630544c94754",
       "mode": "discovery",
@@ -49016,13 +49023,6 @@
       "status": "partial",
       "at": "2026-12-05T17:07:24.049Z",
       "message": "检查11个公开入口，1个未完成，7条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "31fa300b-d328-48af-906f-f325228666f7",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-05T08:33:04.362Z",
-      "message": "检查11个公开入口，1个未完成，3条新候选。全文不足的内容不出刊。"
     }
   ],
   "budget": {
