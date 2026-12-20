@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:57:57.068Z",
+  "updatedAt": "2026-12-20T23:26:31.934Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,30 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-JfCBrTKsNzH9Kj4iH-the-residual-stream-is-already-clean-an-exploration",
+      "type": "update",
+      "title": "the residual stream is already clean (an exploration)",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-20T21:51:47.000Z",
+      "reviewedAt": "2026-12-20T23:26:30.860Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-T3FMzB2sLKdRfGgsc-poisonless-poisoning-inducing-backdoors-via-inconspicuous",
       "type": "update",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "lesswrong.com-posts-FEgjbgjpHyDyqHjej-help-people-outside-of-ai-safety-circles",
-      "type": "update",
-      "title": "Help people outside of AI safety circles",
-      "originalTitle": "",
-      "category": "frontier-safety",
-      "publishedAt": "2026-11-08T16:52:34.000Z",
-      "reviewedAt": "2026-11-08T20:25:44.744Z",
-      "sourceName": "LessWrong · 技术讨论",
-      "sourceUrl": "https://www.lesswrong.com/posts/FEgjbgjpHyDyqHjej/help-people-outside-of-ai-safety-circles",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "failed",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 0,
       "message": "本次公开来源读取未完成"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-20T19:57:56.423Z",
+      "checkedAt": "2026-12-20T23:26:30.860Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "a119cadf-e181-4a31-8201-18fdbf84e19a",
+      "mode": "discovery",
+      "status": "partial",
+      "at": "2026-12-20T23:26:31.934Z",
+      "message": "检查11个公开入口，1个未完成，1条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "79d38384-da37-4f2f-a371-b93b53373ea9",
       "mode": "discovery",
@@ -49015,13 +49022,6 @@
       "mode": "discovery",
       "status": "partial",
       "at": "2026-12-06T01:38:50.731Z",
-      "message": "检查11个公开入口，1个未完成，7条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "8f7285db-2519-4a79-b786-2c1f38384007",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-05T17:07:24.049Z",
       "message": "检查11个公开入口，1个未完成，7条新候选。全文不足的内容不出刊。"
     }
   ],
