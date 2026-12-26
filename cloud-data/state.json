@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:42:34.338Z",
+  "updatedAt": "2026-12-26T06:49:05.948Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,30 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-58t6syE9ffY5eSuKE-end-discontinuity-and-never-look-back",
+      "type": "update",
+      "title": "End Discontinuity & Never Look Back",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-26T05:56:33.000Z",
+      "reviewedAt": "2026-12-26T06:49:05.214Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-fbDZnxhTy9pWGv3Au-i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1",
       "type": "update",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "arxiv:2611.18395",
-      "type": "paper",
-      "title": "Smart Home Agents Make Capable but Unpredictable Grid Operators",
-      "originalTitle": "",
-      "category": "capabilities",
-      "publishedAt": "2026-11-16T05:00:00.000Z",
-      "reviewedAt": "2026-11-16T18:24:49.906Z",
-      "sourceName": "arXiv · 多智能体",
-      "sourceUrl": "https://arxiv.org/abs/2611.18395",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-26T05:42:33.937Z",
+      "checkedAt": "2026-12-26T06:49:05.214Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "417561b5-28ae-443e-917f-183a05716194",
+      "mode": "discovery",
+      "status": "succeeded",
+      "at": "2026-12-26T06:49:05.948Z",
+      "message": "检查11个公开入口，0个未完成，1条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "f12b4fad-890b-49dd-836a-a59be4931190",
       "mode": "discovery",
@@ -49016,13 +49023,6 @@
       "status": "partial",
       "at": "2026-12-14T06:22:15.150Z",
       "message": "检查11个公开入口，1个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "d2a58541-4a4b-46c4-80c2-14c0d8e4f53d",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-13T13:56:30.191Z",
-      "message": "检查11个公开入口，1个未完成，2条新候选。全文不足的内容不出刊。"
     }
   ],
   "budget": {
