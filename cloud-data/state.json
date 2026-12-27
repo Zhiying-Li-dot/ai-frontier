@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:32:34.644Z",
+  "updatedAt": "2026-12-27T06:41:09.930Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -593,6 +593,30 @@
     }
   ],
   "inbox": [
+    {
+      "id": "lesswrong.com-posts-uK3xxpiMfzXMiH5rz-humanity-has-not-already-lost-control",
+      "type": "update",
+      "title": "Humanity has not already lost control",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2026-12-27T05:35:34.000Z",
+      "reviewedAt": "2026-12-27T06:41:09.413Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/uK3xxpiMfzXMiH5rz/humanity-has-not-already-lost-control",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
     {
       "id": "lesswrong.com-posts-bcjXXhBcfgH5Hqvcf-the-wish-network",
       "type": "update",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "arxiv:2611.17482",
-      "type": "paper",
-      "title": "Collective Tree Exploration with Predictions",
-      "originalTitle": "",
-      "category": "capabilities",
-      "publishedAt": "2026-11-16T05:00:00.000Z",
-      "reviewedAt": "2026-11-16T07:23:25.703Z",
-      "sourceName": "arXiv · 多智能体",
-      "sourceUrl": "https://arxiv.org/abs/2611.17482",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:32:34.119Z",
+      "checkedAt": "2026-12-27T06:41:09.413Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "e2c2ff25-6ae6-431d-a872-1f75a1b31326",
+      "mode": "discovery",
+      "status": "succeeded",
+      "at": "2026-12-27T06:41:09.930Z",
+      "message": "检查11个公开入口，0个未完成，1条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "e57e7135-0c37-4b49-9132-d13d0b1a190d",
       "mode": "discovery",
@@ -49015,13 +49022,6 @@
       "mode": "discovery",
       "status": "partial",
       "at": "2026-12-16T11:57:25.002Z",
-      "message": "检查11个公开入口，1个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "f5b2c6c2-c510-42a2-9851-35d7a252cb97",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-16T03:40:58.401Z",
       "message": "检查11个公开入口，1个未完成，20条新候选。全文不足的内容不出刊。"
     }
   ],
