@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T05:56:00.657Z",
+  "updatedAt": "2027-01-02T07:16:51.550Z",
   "settings": {
     "depth": "technical",
     "maxDailyPapers": 4,
@@ -939,6 +939,30 @@
       "reviewedAt": "2027-01-02T05:56:00.185Z",
       "sourceName": "LessWrong · 技术讨论",
       "sourceUrl": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most",
+      "summary": "",
+      "whyItMatters": "",
+      "method": "",
+      "results": "",
+      "limitations": [],
+      "readingMinutes": 5,
+      "tags": [],
+      "status": "awaiting-fulltext",
+      "sourceCoverage": "metadata-only",
+      "analysis": "",
+      "qualityNotes": "",
+      "evidence": [],
+      "priorWork": []
+    },
+    {
+      "id": "lesswrong.com-posts-ynqLedQdxwnfBS6gY-the-four-t-s-of-ai-catastrophic-risk",
+      "type": "update",
+      "title": "The Four T's of AI Catastrophic Risk",
+      "originalTitle": "",
+      "category": "frontier-safety",
+      "publishedAt": "2027-01-01T21:10:34.000Z",
+      "reviewedAt": "2027-01-02T07:16:51.200Z",
+      "sourceName": "LessWrong · 技术讨论",
+      "sourceUrl": "https://www.lesswrong.com/posts/ynqLedQdxwnfBS6gY/the-four-t-s-of-ai-catastrophic-risk",
       "summary": "",
       "whyItMatters": "",
       "method": "",
@@ -48568,112 +48592,95 @@
       "qualityNotes": "",
       "evidence": [],
       "priorWork": []
-    },
-    {
-      "id": "lesswrong.com-posts-rEdEKoFsnGXityjcL-nuclear-may-have-had-bigger-problems-than-over-regulation",
-      "type": "update",
-      "title": "Nuclear may have had bigger problems than over-regulation",
-      "originalTitle": "",
-      "category": "frontier-safety",
-      "publishedAt": "2026-11-22T06:59:58.000Z",
-      "reviewedAt": "2026-11-22T07:33:38.222Z",
-      "sourceName": "LessWrong · 技术讨论",
-      "sourceUrl": "https://www.lesswrong.com/posts/rEdEKoFsnGXityjcL/nuclear-may-have-had-bigger-problems-than-over-regulation",
-      "summary": "",
-      "whyItMatters": "",
-      "method": "",
-      "results": "",
-      "limitations": [],
-      "readingMinutes": 5,
-      "tags": [],
-      "status": "awaiting-fulltext",
-      "sourceCoverage": "metadata-only",
-      "analysis": "",
-      "qualityNotes": "",
-      "evidence": [],
-      "priorWork": []
     }
   ],
   "sources": [
     {
       "id": "arxiv-ai",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cl",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-lg",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cr",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-ma",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "arxiv-cv",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 0,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "openai",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "deepmind",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "google-research",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 15,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "alignment-forum",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     },
     {
       "id": "lesswrong",
       "status": "ok",
-      "checkedAt": "2027-01-02T05:56:00.185Z",
+      "checkedAt": "2027-01-02T07:16:51.200Z",
       "count": 10,
       "message": "题录发现，不代表完成精读"
     }
   ],
   "runs": [
+    {
+      "id": "317876c7-608e-4929-87aa-a4e3ae69d683",
+      "mode": "discovery",
+      "status": "succeeded",
+      "at": "2027-01-02T07:16:51.550Z",
+      "message": "检查11个公开入口，0个未完成，2条新候选。全文不足的内容不出刊。"
+    },
     {
       "id": "d19bc94c-7e57-47f1-a281-c0bf08809f7b",
       "mode": "discovery",
@@ -49016,13 +49023,6 @@
       "status": "partial",
       "at": "2026-12-21T06:31:16.722Z",
       "message": "检查11个公开入口，1个未完成，20条新候选。全文不足的内容不出刊。"
-    },
-    {
-      "id": "c2a16320-4609-419d-9a1a-a80c40adf59f",
-      "mode": "discovery",
-      "status": "partial",
-      "at": "2026-12-21T05:23:10.796Z",
-      "message": "检查11个公开入口，1个未完成，5条新候选。全文不足的内容不出刊。"
     }
   ],
   "budget": {
